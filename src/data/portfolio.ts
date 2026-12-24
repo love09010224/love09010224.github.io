@@ -61,8 +61,10 @@ export const results: CtfResult[] = [
   { event: 'DEF CON 34 Final', year: 2026, place: 7, team: "Jinddabi’s", featured: true },
   { event: 'Hacktheon Sejong Final', year: 2026, place: 2, team: 'SHA-4', division: 'Beginner', featured: true },
   { event: 'Codegate Final', year: 2026, place: 2, team: '따따', division: 'General', featured: true },
+  { event: 'Whitehat Contest 2026', year: 2026, place: 3, team: '이성민남친구함', division: '대학생부', featured: true},
   { event: 'Hacking Camp 31st CTF', year: 2025, place: 2, team: 'K-Pop Demon Hackers', featured: true },
- 
+  
+
   { event: 'TJCTF', year: 2026, place: 1, team: "Jinddabi’s", featured: false },
   { event: 'ACTF', year: 2026, place: 1, team: '따따', featured: false },
   { event: 'DiceCTF Quals', year: 2026, place: 5, team: '따따', featured: false },
@@ -75,6 +77,7 @@ export const results: CtfResult[] = [
   { event: 'SAS CTF Quals', year: 2026, place: 5, team: '따따', featured: false },
   { event: 'CCE Final', year: 2026, place: 8, team: '이성민남친구함', division: 'General', featured: false },
   { event: 'FAUST CTF (A&D)', year: 2026, place: 5, team: '따따', featured: false },
+  { event: '2026 AI Red Teaming Contest', year: 2026, place: 5, team: '개인', featured: false },
   
 ];
 
